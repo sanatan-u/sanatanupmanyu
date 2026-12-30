@@ -9,7 +9,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "About — Sanatan Upmanyu",
     description:
-      "Data-science executive with 18+ years in AI for biomedicine. Architect of the AlphaMeld platform. Based in Basel, Switzerland.",
+      "Data-science executive with 18+ years across wet-lab biology and AI for biomedicine. Architect of the AlphaMeld platform. Based in Basel, Switzerland.",
     type: "profile",
   },
 };

@@ -6,12 +6,12 @@ import { FadeUp } from "@/components/fade-up";
 export const metadata: Metadata = {
   title: "Speaking",
   description:
-    "Keynotes, panels, and workshops at Web Summit, Microsoft AI Tour, GlobalBioIndia, and industry meetups on AI, drug discovery, and digital health.",
+    "Talks, panels, workshops and startup pitches at Web Summit, Microsoft AI Tour, GlobalBioIndia and industry meetups on AI, drug discovery and digital health.",
   alternates: { canonical: "/speaking" },
   openGraph: {
     title: "Speaking — Sanatan Upmanyu",
     description:
-      "Conference talks and panels on AI for biomedicine, reaching thousands of attendees in pharma and deep-tech.",
+      "Conference talks, panels and startup pitches on AI for biomedicine.",
   },
 };
 
@@ -44,9 +44,8 @@ export default function SpeakingPage() {
         Speaking.
       </h1>
       <p className="text-[17px] leading-[1.65] text-ink-2 max-w-[62ch] mb-12">
-        Keynotes, panels, and workshops at Web Summit, Microsoft AI Tour,
-        GlobalBioIndia, and industry meetups — reaching thousands of attendees
-        in pharma, biotech, and deep-tech. Open to 2026 invitations.
+        Talks, panels, workshops and startup pitches at Web Summit, Microsoft AI
+        Tour, GlobalBioIndia and industry meetups. Open to 2027 invitations.
       </p>
 
       {years.map((year) => (

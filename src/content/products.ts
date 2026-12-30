@@ -43,7 +43,7 @@ export const products: Product[] = [
     stage: "Live",
     tags: ["Full Stack", "Regulatory", "AI/ML"],
     url: "https://app.quriousri.com",
-    builtFor: "Artixio Pvt Ltd",
+    builtFor: "Artixio",
     impact: "Regulatory intelligence, product registers and patents in one platform, plus reference-product search, per-section gap assessment and CTD authoring for generic filings",
     description:
       "Secure regulatory-intelligence platform for pharma and biotech regulatory teams. A Regulatory Explorer and AI assistant search agency guidelines and announcements with full text, translations and cited answers, while analytics and a weekly regulatory brief track activity by market. Databases cover national product registers, market landscapes, US Orange Book and Purple Book patents and exclusivity, cross-market matrices and company portfolios. For generic filings, an RLD Finder identifies the reference product in each target market, Gap Assessment judges a held dossier section by section against target-market rules, and Dossier Authoring drafts CMC sections in a live co-editing editor with eCTD export, evaluated so far against expert gold standards for 2.3.S, 3.2.P.1 and 3.2.P.3.3. A Report Builder researches documents from a shared evidence ledger, and My Products flags which regulatory changes affect each product now, later or not yet. English and Japanese, with SSO, MFA, passkeys and a tamper-evident audit trail.",
@@ -89,7 +89,7 @@ export const products: Product[] = [
       "End-to-end booking and scheduling platform — custom-built to client specification with real-time availability, notifications, and management dashboard.",
   },
   {
-    name: "Regulatory Intelligence for ArtiXio",
+    name: "Regulatory Intelligence for Artixio",
     stage: "Live",
     tags: ["AI/ML", "Regulatory", "Automation"],
     impact: "Auto-drafts submission dossiers for first-in-class device filings; opened a new non-pharma revenue channel",

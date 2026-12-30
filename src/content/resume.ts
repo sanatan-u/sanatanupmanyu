@@ -8,7 +8,7 @@
 
 import { site } from "./site";
 import { experience, education, type Role } from "./experience";
-import { publications, patents } from "./publications";
+import { publicationGroups, patents } from "./publications";
 import { platforms, type Platform } from "./platforms";
 import { products } from "./products";
 import { talks } from "./speaking";
@@ -24,7 +24,7 @@ export const resumeContact = {
 } as const;
 
 export const resumeSummary =
-  "Data-science and technology executive with 18+ years spanning wet-lab biology, AI/ML engineering, and cross-border leadership across pharma, biotech, and consumer health. Currently holds three concurrent executive mandates — co-founder at Apxora, site head and head of data sciences for AlphaMeld's Basel operation, and CTO at Artixio — with ownership of technology strategy, org building, and P&L-level delivery in each. Architected the AlphaMeld® Operating System, which compresses hypothesis-to-insight cycles from months to weeks, and built QuriousRI from concept into a regulatory platform that now performs CTD dossier authoring and per-section market-entry gap assessment across Modules 2–5 and 12+ agencies. Differentiated by the rare combination of bench-level molecular biology, production AI engineering, and regulatory fluency — the span required to take a decision from target hypothesis through trial design to a filed dossier.";
+  "Data-science and technology executive with 18+ years spanning wet-lab biology, AI/ML engineering, and cross-border leadership across pharma, biotech, and consumer health. Leads data science and AI product delivery across drug discovery, clinical development and regulatory. Architected the AlphaMeld® Operating System, which compresses hypothesis-to-insight cycles from months to weeks, and built QuriousRI from concept into a regulatory platform that now performs CTD dossier authoring and per-section market-entry gap assessment across Modules 2–5 and 12+ agencies. Differentiated by the rare combination of bench-level molecular biology, production AI engineering, and regulatory fluency — the span required to take a decision from target hypothesis through trial design to a filed dossier.";
 
 export type ScopeItem = { label: string; value: string };
 
@@ -33,12 +33,12 @@ export const resumeScope: ScopeItem[] = [
   {
     label: "Executive Scope",
     value:
-      "Co-Founder (Apxora) · Site Head & Head of Data Sciences, Basel (AlphaMeld) · CTO (Artixio) · Advisory board seat (RenaissThera)",
+      "Site Head & Head of Data Sciences, Basel (AlphaMeld) · Co-Founder (Apxora) · Co-Founder & CTO (Artixio) · Advisory board seat (RenaissThera)",
   },
   {
     label: "Org & Ventures",
     value:
-      "2 companies co-founded · Basel site P&L and delivery accountability · data-science teams built and led since 2010",
+      "3 companies co-founded · Basel site delivery accountability · data-science teams built and led since 2010",
   },
   {
     label: "Products Shipped",
@@ -53,7 +53,7 @@ export const resumeScope: ScopeItem[] = [
   {
     label: "Evidence & Standing",
     value:
-      "2 patent applications (co-inventor) · 5 peer-reviewed publications · invited speaker and panelist at industry forums (Web Summit, Microsoft AI Tour, GlobalBioIndia)",
+      "1 peer-reviewed journal paper · 3 conference abstracts · 1 conference poster · 2 patent applications (co-inventor) · speaker, panelist and startup presenter at industry events (GlobalBioIndia, Basel Data Science & AI Meetup, Web Summit, Microsoft AI Tour)",
   },
   {
     label: "Domain Span",
@@ -68,7 +68,7 @@ export const resumeCompetencies: Competency[] = [
   {
     label: "Executive Leadership",
     items: [
-      "P&L & site management",
+      "Site management",
       "Org building & hiring",
       "Cross-border teams",
       "Board & advisory",
@@ -186,7 +186,13 @@ export const resumePatentsHeading = "Patent Applications (co-inventor)";
 export const resumePatentsNote =
   "Both cited in granted US patent 11,564,986 (talabostat with checkpoint inhibitors, OnkosXcel Therapeutics)";
 
+// The PDF leaves out the oldest talk so that it ends on page 4. The /resume and
+// /speaking pages still list it.
+export const resumePdfTalks = talks.filter(
+  (t) => t.event !== "AI for Pharma & Biotech",
+);
+
 // Re-export the raw content the page and PDF render directly, so they import
 // everything résumé-related from one module.
-export { experience, education, publications, patents, platforms, talks };
+export { experience, education, publicationGroups, patents, platforms, talks };
 export type { Role };

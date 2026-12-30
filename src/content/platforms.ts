@@ -40,10 +40,10 @@ export const platforms: Platform[] = [
     name: "ChatAlphaMeld Benchmark Suite",
     stage: "Research",
     tags: ["AI/ML", "NLP", "Automation"],
-    impact: "97.34% accuracy on 188-question ACM benchmark",
+    impact: "97.34% accuracy on 188-question biomedical benchmark",
     url: "https://www.inveniai.com/press-detail.php?id=22",
     description:
-      "Two agentic workflow engines fine-tuned on biomedical tasks; outperformed leading general-purpose frontier LLMs; delivered richer step-by-step rationales critical for complex clinical questions.",
+      "Two agentic workflow engines fine-tuned on biomedical tasks; outperformed the general-purpose frontier LLMs tested; delivered richer step-by-step rationales critical for complex clinical questions.",
   },
   {
     name: "SequenceFlow® ResearchNexus & Clinical Navigator",

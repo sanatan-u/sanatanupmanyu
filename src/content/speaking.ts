@@ -20,7 +20,7 @@ export const talks: Talk[] = [
     role: "Startup Showcase",
     topic: "Agentic AI for Asset and Portfolio Lifecycle Decisions",
     location: "Lisbon",
-    date: "14 Nov 2025",
+    date: "10-13 Nov 2025",
   },
   {
     event: "Microsoft AI Tour",

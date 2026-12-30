@@ -19,11 +19,11 @@ import {
   resumeSelectedWork,
   experience,
   education,
-  publications,
+  publicationGroups,
   patents,
   resumePatentsHeading,
   resumePatentsNote,
-  talks,
+  resumePdfTalks,
 } from "@/content/resume";
 
 // ── Fonts ───────────────────────────────────────────────────────────────────
@@ -313,10 +313,17 @@ function ResumeDocument() {
 
         {/* Publications */}
         <SectionTitle>Publications</SectionTitle>
-        {publications.map((pub, i) => (
-          <Text key={pub.citation} style={styles.smaller}>
-            {i + 1}. {s(pub.citation)} {s(pub.venue)}.
-          </Text>
+        {publicationGroups.map((g) => (
+          <View key={g.kind}>
+            <Text style={styles.compLabel} minPresenceAhead={24}>
+              {g.heading}
+            </Text>
+            {g.items.map((pub, i) => (
+              <Text key={pub.citation} style={styles.smaller}>
+                {i + 1}. {s(pub.citation)} {s(pub.venue)}.
+              </Text>
+            ))}
+          </View>
         ))}
 
         {/* Patent applications */}
@@ -330,7 +337,7 @@ function ResumeDocument() {
 
         {/* Speaking */}
         <SectionTitle>Selected Speaking &amp; Panels</SectionTitle>
-        {talks.map((t) => (
+        {resumePdfTalks.map((t) => (
           <Bullet key={`${t.event}-${t.date}`}>
             {`${s(t.event)} - ${s(t.role)}: ${s(t.topic)} (${s(t.location)}, ${t.date})`}
           </Bullet>

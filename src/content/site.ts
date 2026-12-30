@@ -6,7 +6,7 @@ export const site = {
   tagline:
     "I build AI systems that help pharma and biotech teams move drugs from hypothesis to patient — faster and with better evidence.",
   currently:
-    "Currently co-founder at Apxora, head of data science at AlphaMeld GmbH (formerly InveniAI GmbH), and CTO at Artixio — where I'm building QuriousRI. Based in Basel.",
+    "Currently co-founder at Apxora, head of data science at AlphaMeld GmbH (formerly InveniAI GmbH), and co-founder & CTO at Artixio — where I'm building QuriousRI. Based in Basel.",
   location: "Basel, Switzerland",
   emails: {
     personal: "sanatan.u@gmail.com",
@@ -15,11 +15,11 @@ export const site = {
   linkedin: "https://www.linkedin.com/in/sanatanupmanyu/",
   linkedinLabel: "linkedin.com/in/sanatanupmanyu",
   github: "https://github.com/sanatan-u",
-  statsInline: "18+ years experience · 5+ platforms · 2 patent applications · 5 publications",
+  statsInline: "18+ years experience · 5+ platforms · 2 patent applications · 4 papers & abstracts",
   stats: [
     { value: "18+", label: "Years Experience" },
     { value: "5+", label: "Platforms Built" },
-    { value: "5", label: "Publications" },
+    { value: "4", label: "Papers & Abstracts" },
     { value: "2", label: "Patent Applications" },
   ],
   availability: "Open to consulting & advisory",
@@ -51,7 +51,7 @@ export const site = {
   currentRoles: [
     { role: "Co-Founder", org: "Apxora GmbH" },
     { role: "Head of Data Science", org: "AlphaMeld GmbH" },
-    { role: "CTO", org: "Artixio" },
+    { role: "Co-Founder & CTO", org: "Artixio" },
   ],
   nav: [
     { href: "/about", label: "about" },

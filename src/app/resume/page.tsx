@@ -12,7 +12,7 @@ import {
   resumeSelectedWork,
   experience,
   education,
-  publications,
+  publicationGroups,
   patents,
   resumePatentsHeading,
   resumePatentsNote,
@@ -22,7 +22,7 @@ import {
 export const metadata: Metadata = {
   title: "Résumé",
   description:
-    "Résumé of Sanatan Upmanyu — data-science and technology executive with 18+ years in AI for biomedicine, holding three concurrent executive mandates across Basel and India. Download as PDF or machine-readable JSON.",
+    "Résumé of Sanatan Upmanyu, data-science and technology executive with 18+ years across wet-lab biology and AI for biomedicine. Download as PDF.",
   alternates: { canonical: "/resume" },
   openGraph: {
     title: "Résumé — Sanatan Upmanyu",
@@ -272,25 +272,34 @@ export default function ResumePage() {
       {/* ── Full-width: Publications + Patent applications ── */}
       <section className="mt-14 break-inside-avoid">
         <SectionTitle>Publications</SectionTitle>
-        <ol className="grid gap-x-14 gap-y-2.5 md:grid-cols-2 text-[12.5px] text-ink-2 leading-relaxed list-decimal pl-5">
-          {publications.map((pub) => (
-            <li key={pub.citation} className="pl-1">
-              {pub.url ? (
-                <a
-                  href={pub.url}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="hover:text-accent transition-colors"
-                >
-                  {pub.citation}
-                </a>
-              ) : (
-                pub.citation
-              )}{" "}
-              <span className="text-ink-3 italic">{pub.venue}.</span>
-            </li>
+        <div className="space-y-5">
+          {publicationGroups.map((g) => (
+            <div key={g.kind}>
+              <h3 className="text-[13px] font-medium text-ink mb-1.5">
+                {g.heading}
+              </h3>
+              <ol className="grid gap-x-14 gap-y-2.5 md:grid-cols-2 text-[12.5px] text-ink-2 leading-relaxed list-decimal pl-5">
+                {g.items.map((pub) => (
+                  <li key={pub.citation} className="pl-1">
+                    {pub.url ? (
+                      <a
+                        href={pub.url}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="hover:text-accent transition-colors"
+                      >
+                        {pub.citation}
+                      </a>
+                    ) : (
+                      pub.citation
+                    )}{" "}
+                    <span className="text-ink-3 italic">{pub.venue}.</span>
+                  </li>
+                ))}
+              </ol>
+            </div>
           ))}
-        </ol>
+        </div>
       </section>
 
       <section className="mt-12 break-inside-avoid">
