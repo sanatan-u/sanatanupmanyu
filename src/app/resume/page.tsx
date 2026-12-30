@@ -14,6 +14,8 @@ import {
   education,
   publications,
   patents,
+  resumePatentsHeading,
+  resumePatentsNote,
   talks,
 } from "@/content/resume";
 
@@ -267,7 +269,7 @@ export default function ResumePage() {
         </aside>
       </div>
 
-      {/* ── Full-width: Publications + Patents ── */}
+      {/* ── Full-width: Publications + Patent applications ── */}
       <section className="mt-14 break-inside-avoid">
         <SectionTitle>Publications</SectionTitle>
         <ol className="grid gap-x-14 gap-y-2.5 md:grid-cols-2 text-[12.5px] text-ink-2 leading-relaxed list-decimal pl-5">
@@ -292,7 +294,7 @@ export default function ResumePage() {
       </section>
 
       <section className="mt-12 break-inside-avoid">
-        <SectionTitle>Patents</SectionTitle>
+        <SectionTitle>{resumePatentsHeading}</SectionTitle>
         <ul className="grid gap-x-14 gap-y-2 md:grid-cols-2 text-[12.5px] text-ink-2 leading-relaxed">
           {patents.map((p) => (
             <li key={p.number} className="pl-4 -indent-4">
@@ -309,12 +311,13 @@ export default function ResumePage() {
               ) : (
                 p.title
               )}{" "}
-              <span className="text-ink-3">
-                ({p.number}, {p.office})
-              </span>
+              <span className="text-ink-3">({p.number})</span>
             </li>
           ))}
         </ul>
+        <p className="mt-3 text-[12.5px] text-ink-3 leading-relaxed">
+          {resumePatentsNote}
+        </p>
       </section>
     </div>
   );

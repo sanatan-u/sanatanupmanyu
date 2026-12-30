@@ -53,7 +53,7 @@ export const resumeScope: ScopeItem[] = [
   {
     label: "Evidence & Standing",
     value:
-      "2 patents · 5 peer-reviewed publications · invited speaker and panelist at industry forums (Web Summit, Microsoft AI Tour, GlobalBioIndia)",
+      "2 patent applications (co-inventor) · 5 peer-reviewed publications · invited speaker and panelist at industry forums (Web Summit, Microsoft AI Tour, GlobalBioIndia)",
   },
   {
     label: "Domain Span",
@@ -179,6 +179,12 @@ export const resumeSelectedWork: Platform[] = [
   ),
   pick(platforms, "ChatAlphaMeld Benchmark Suite"),
 ];
+
+// Both entries in `patents` are published applications, not granted patents, so
+// the résumé heading says so. The note records who cites them.
+export const resumePatentsHeading = "Patent Applications (co-inventor)";
+export const resumePatentsNote =
+  "Both cited in granted US patent 11,564,986 (talabostat with checkpoint inhibitors, OnkosXcel Therapeutics)";
 
 // Re-export the raw content the page and PDF render directly, so they import
 // everything résumé-related from one module.

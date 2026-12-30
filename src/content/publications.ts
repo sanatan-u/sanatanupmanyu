@@ -56,13 +56,13 @@ export const patents: Patent[] = [
   {
     title:
       "Novel Immunomodulatory Therapeutic Strategies Targeting Tumors in Cancer",
-    number: "US20180134771",
+    number: "US20180134771A1",
     office: "United States Patent and Trademark Office",
     url: "https://patents.google.com/patent/US20180134771A1",
   },
   {
     title: "Immunomodulation Therapies for Cancer",
-    number: "US20190008918",
+    number: "US20190008918A1",
     office: "United States Patent and Trademark Office",
     url: "https://patents.google.com/patent/US20190008918A1",
   },

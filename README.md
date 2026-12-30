@@ -43,5 +43,5 @@ Edit files under `src/content/` — no layout changes required for most updates.
 - `platforms.ts` — flagship platforms
 - `products.ts` — shipped products
 - `experience.ts` — career timeline + education
-- `publications.ts` — publications + patents
+- `publications.ts` — publications + patent applications
 - `speaking.ts` — talks and panels

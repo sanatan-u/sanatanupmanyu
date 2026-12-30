@@ -3,14 +3,14 @@ import { ExternalLink } from "lucide-react";
 import { publications, patents } from "@/content/publications";
 
 export const metadata: Metadata = {
-  title: "Publications & Patents",
+  title: "Publications & Patent Applications",
   description:
-    "Peer-reviewed papers and granted patents in AI for drug discovery, immuno-oncology, knowledge graphs, and molecular biology.",
+    "Peer-reviewed papers and patent applications in AI for drug discovery, immuno-oncology, knowledge graphs, and molecular biology.",
   alternates: { canonical: "/publications" },
   openGraph: {
-    title: "Publications & Patents — Sanatan Upmanyu",
+    title: "Publications & Patent Applications — Sanatan Upmanyu",
     description:
-      "5 peer-reviewed publications and 2 granted US patents covering AI-driven drug discovery, immuno-oncology, and biomedical NLP.",
+      "5 peer-reviewed publications and 2 US patent applications covering AI-driven drug discovery, immuno-oncology, and biomedical NLP.",
   },
 };
 
@@ -21,8 +21,8 @@ export default function PublicationsPage() {
         Publications.
       </h1>
       <p className="text-[17px] leading-[1.65] text-ink-2 max-w-[62ch] mb-12">
-        Peer-reviewed work and granted patents in AI for drug discovery,
-        immuno-oncology, and molecular biology.
+        Peer-reviewed work and patent applications in AI for drug
+        discovery, immuno-oncology, and molecular biology.
       </p>
       <section>
         <h2 className="display text-[clamp(1.5rem,2.5vw,2rem)] mb-6">Papers</h2>
@@ -79,7 +79,9 @@ export default function PublicationsPage() {
         </ol>
       </section>
       <section className="mt-16">
-        <h2 className="display text-[clamp(1.5rem,2.5vw,2rem)] mb-6">Patents</h2>
+        <h2 className="display text-[clamp(1.5rem,2.5vw,2rem)] mb-6">
+          Patent applications
+        </h2>
         <ul className="space-y-6">
           {patents.map((p) => (
             <li
@@ -96,7 +98,7 @@ export default function PublicationsPage() {
                     target="_blank"
                     rel="noopener noreferrer"
                     className="mt-2 inline-flex items-center gap-1 text-sm text-accent hover:text-accent-ink"
-                    aria-label={`Open patent ${p.number} on Google Patents`}
+                    aria-label={`Open patent application ${p.number} on Google Patents`}
                   >
                     View on Google Patents{" "}
                     <ExternalLink size={12} strokeWidth={1.75} aria-hidden />

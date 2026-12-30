@@ -53,13 +53,13 @@ export function PersonJsonLd() {
     hasCredential: [
       {
         "@type": "EducationalOccupationalCredential",
-        credentialCategory: "Patent",
-        name: "US20180134771 — Novel Immunomodulatory Therapeutic Strategies Targeting Tumors in Cancer",
+        credentialCategory: "Patent application",
+        name: "US20180134771A1 — Novel Immunomodulatory Therapeutic Strategies Targeting Tumors in Cancer",
       },
       {
         "@type": "EducationalOccupationalCredential",
-        credentialCategory: "Patent",
-        name: "US20190008918 — Immunomodulation Therapies for Cancer",
+        credentialCategory: "Patent application",
+        name: "US20190008918A1 — Immunomodulation Therapies for Cancer",
       },
     ],
   };

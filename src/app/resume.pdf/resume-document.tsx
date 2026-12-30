@@ -21,6 +21,8 @@ import {
   education,
   publications,
   patents,
+  resumePatentsHeading,
+  resumePatentsNote,
   talks,
 } from "@/content/resume";
 
@@ -317,13 +319,14 @@ function ResumeDocument() {
           </Text>
         ))}
 
-        {/* Patents */}
-        <SectionTitle>Patents</SectionTitle>
+        {/* Patent applications */}
+        <SectionTitle>{resumePatentsHeading}</SectionTitle>
         {patents.map((p) => (
           <Bullet key={p.number}>
-            {`${s(p.title)} (${p.number}, ${p.office})`}
+            {`${s(p.title)} (${p.number})`}
           </Bullet>
         ))}
+        <Text style={styles.smaller}>{s(resumePatentsNote)}</Text>
 
         {/* Speaking */}
         <SectionTitle>Selected Speaking &amp; Panels</SectionTitle>
