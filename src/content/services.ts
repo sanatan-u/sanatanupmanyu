@@ -2,7 +2,7 @@ export type ServicePillar = {
   id: string;
   title: string;
   kicker: string;
-  items: { name: string; description: string }[];
+  items: { name: string; description?: string }[];
 };
 
 export const servicePillars: ServicePillar[] = [
@@ -102,16 +102,8 @@ export const servicePillars: ServicePillar[] = [
         description:
           "Strategic consulting for pharma/biotech on technology adoption, portfolio decisions, and R&D transformation with actionable analytics.",
       },
-      {
-        name: "Product Vision & Agile Delivery",
-        description:
-          "End-to-end product lifecycle — from concept to commercial SaaS platforms, using Agile methodologies and P&L management.",
-      },
-      {
-        name: "Speaking & Thought Leadership",
-        description:
-          "Keynotes and panels at Web Summit, Microsoft AI Tour, GlobalBioIndia, and industry meetups reaching thousands of attendees.",
-      },
+      { name: "Product Vision & Agile Delivery" },
+      { name: "Speaking & Thought Leadership" },
     ],
   },
 ];
